@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<title id="title">Meshtastic: red híbrida de radio y mensajería</title><desc id="desc">Un teléfono con aplicación de mensajería se conecta mediante Bluetooth a un nodo LoRa, que enlaza por radio con otros nodos. Un receptor GNSS opcional permite representar ubicaciones en un mapa.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0c223d"/><stop offset="1" stop-color="#164666"/></linearGradient><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="#4ccac7"/></marker></defs>
+<rect width="1100" height="430" rx="24" fill="url(#b)"/>
+<text x="45" y="58" fill="#f0f8ff" font-family="Arial,sans-serif" font-size="29" font-weight="bold">Meshtastic · radio + datos + interfaz</text>
+<text x="45" y="90" fill="#b7d4e4" font-family="Arial,sans-serif" font-size="16">Una experiencia de mensajería sobre una red LoRa descentralizada</text>
+<rect x="55" y="132" width="155" height="195" rx="19" fill="#15202f" stroke="#95d8e6" stroke-width="3"/>
+<rect x="67" y="153" width="131" height="149" rx="8" fill="#e7f8fb"/>
+<text x="82" y="184" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#25475a">Mensajes</text>
+<rect x="80" y="198" width="104" height="30" rx="9" fill="#b8e4ed"/><text x="90" y="217" font-size="12" font-family="Arial" fill="#17354c">¿Me recibes?</text>
+<rect x="95" y="236" width="89" height="30" rx="9" fill="#4baaa7"/><text x="110" y="255" font-size="12" font-family="Arial" fill="white">Recibido</text>
+<text x="132" y="352" text-anchor="middle" fill="white" font-family="Arial" font-size="16">Móvil</text>
+<line x1="212" y1="222" x2="325" y2="222" stroke="#4ccac7" stroke-width="4" stroke-dasharray="8 7" marker-end="url(#arrow)"/><text x="268" y="202" fill="#b5e3e1" font-family="Arial" font-size="14" text-anchor="middle">BLE / USB</text>
+<g stroke="#8ed8de" stroke-width="3" fill="#163951"><rect x="337" y="159" width="153" height="126" rx="15"/><rect x="354" y="178" width="60" height="42" rx="6" fill="#2a6175"/><path d="M448 159 V113"/><circle cx="448" cy="112" r="5" fill="#81e4cb"/></g><text x="413" y="316" text-anchor="middle" fill="white" font-family="Arial" font-size="16">Nodo LoRa</text><text x="413" y="338" text-anchor="middle" fill="#bdd5e0" font-family="Arial" font-size="13">Firmware</text>
+<path d="M497 201 C539 162 558 162 601 201" fill="none" stroke="#47e4bd" stroke-width="3"/><path d="M513 219 C543 197 554 197 585 219" fill="none" stroke="#47e4bd" stroke-width="3"/><text x="548" y="159" fill="#b5e3e1" font-family="Arial" font-size="14" text-anchor="middle">Malla de radio</text>
+<g stroke="#8ed8de" stroke-width="3" fill="#153d56"><rect x="616" y="170" width="140" height="100" rx="15"/><rect x="808" y="170" width="140" height="100" rx="15"/><path d="M680 169 V128 M871 169 V128"/></g><path d="M756 219 H808" stroke="#47e4bd" stroke-width="3" stroke-dasharray="6 6" marker-end="url(#arrow)"/>
+<text x="686" y="226" text-anchor="middle" fill="white" font-family="Arial" font-size="16">Nodo B</text><text x="878" y="226" text-anchor="middle" fill="white" font-family="Arial" font-size="16">Nodo C</text><text x="782" y="311" text-anchor="middle" fill="#d0e9f2" font-family="Arial" font-size="15">Reenvío de paquetes sin Internet</text>
+<path d="M418 288 V379 H844 V342" fill="none" stroke="#b6c4fd" stroke-width="2" stroke-dasharray="6 7"/>
+<text x="554" y="373" fill="#d5dcff" font-family="Arial" font-size="13">GNSS opcional → posición y mapas</text>
+<text x="1041" y="399" text-anchor="end" fill="#81a8bd" font-size="13" font-family="Arial">Esquema conceptual original</text>
+</svg>

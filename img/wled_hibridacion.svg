@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+<title id="title">WLED: hibridación audiovisual mediante software</title><desc id="desc">El sonido entra por un micrófono, se procesa en el ESP32 con WLED y sus características se convierten en patrones luminosos de una tira LED. Una interfaz web configura los efectos.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1c1538"/><stop offset="1" stop-color="#35275f"/></linearGradient><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10" fill="#ccacf5"/></marker></defs>
+<rect width="1100" height="430" rx="24" fill="url(#bg)"/>
+<text x="48" y="58" fill="#f7efff" font-family="Arial,sans-serif" font-size="29" font-weight="bold">WLED · sonido + algoritmos + luz</text>
+<text x="48" y="90" fill="#cfc3f1" font-family="Arial,sans-serif" font-size="16">La señal acústica se convierte en una experiencia visual configurable</text>
+<rect x="58" y="135" width="210" height="161" rx="19" fill="#292047" stroke="#aa8cdb" stroke-width="2"/><text x="162" y="166" fill="#fff" font-size="18" font-family="Arial" text-anchor="middle">Audio</text>
+<path d="M77 232 L94 232 L104 208 L115 251 L126 190 L137 256 L148 212 L160 236 L174 218 L192 232 L249 232" stroke="#f7b3db" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="163" y="273" fill="#dcd0fa" font-size="14" font-family="Arial" text-anchor="middle">Micrófono / línea</text>
+<line x1="278" y1="215" x2="368" y2="215" stroke="#cda5ff" stroke-width="4" marker-end="url(#a)"/>
+<rect x="382" y="136" width="265" height="160" rx="20" fill="#292047" stroke="#aa8cdb" stroke-width="2"/><rect x="409" y="171" width="96" height="74" rx="8" fill="#544875" stroke="#8f88b5"/><text x="456" y="203" fill="white" font-family="Arial" font-size="18" text-anchor="middle">ESP32</text><text x="456" y="225" fill="#daceff" font-family="Arial" font-size="12" text-anchor="middle">WLED</text>
+<text x="563" y="189" fill="#efe4ff" font-size="14" font-family="Arial" text-anchor="middle">Análisis</text><text x="563" y="211" fill="#efe4ff" font-size="14" font-family="Arial" text-anchor="middle">de audio</text><text x="563" y="237" fill="#cda5ff" font-size="13" font-family="Arial" text-anchor="middle">Efectos</text><text x="563" y="255" fill="#cda5ff" font-size="13" font-family="Arial" text-anchor="middle">programables</text>
+<line x1="655" y1="215" x2="738" y2="215" stroke="#cda5ff" stroke-width="4" marker-end="url(#a)"/>
+<rect x="752" y="136" width="284" height="160" rx="20" fill="#292047" stroke="#aa8cdb" stroke-width="2"/><text x="894" y="167" fill="#fff" font-size="18" font-family="Arial" text-anchor="middle">Iluminación LED</text>
+<rect x="778" y="188" width="17" height="54" rx="6" fill="#ff608a"/><rect x="801" y="188" width="17" height="54" rx="6" fill="#fd9852"/><rect x="824" y="188" width="17" height="54" rx="6" fill="#ffe268"/><rect x="847" y="188" width="17" height="54" rx="6" fill="#67e7be"/><rect x="870" y="188" width="17" height="54" rx="6" fill="#3db6ff"/><rect x="893" y="188" width="17" height="54" rx="6" fill="#a883ff"/><rect x="916" y="188" width="17" height="54" rx="6" fill="#ff6fd5"/><rect x="939" y="188" width="17" height="54" rx="6" fill="#ff608a"/><rect x="962" y="188" width="17" height="54" rx="6" fill="#fd9852"/><rect x="985" y="188" width="17" height="54" rx="6" fill="#ffe268"/>
+
+<text x="894" y="272" fill="#dcd0fa" font-size="14" font-family="Arial" text-anchor="middle">Color · ritmo · movimiento</text>
+<rect x="395" y="336" width="246" height="55" rx="12" fill="#433865" stroke="#a58ed4"/><text x="518" y="359" fill="#ffffff" font-family="Arial" font-size="15" text-anchor="middle">Interfaz web / API</text><text x="518" y="379" fill="#d9c6fb" font-family="Arial" font-size="12" text-anchor="middle">Paletas · presets · sincronización</text>
+<path d="M518 334 V299" fill="none" stroke="#a58ed4" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="1040" y="402" text-anchor="end" fill="#aa9bc8" font-family="Arial" font-size="13">Esquema conceptual original</text>
+</svg>
